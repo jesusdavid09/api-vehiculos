@@ -1,0 +1,30 @@
+{
+  "name": "api-vehiculos",
+  "version": "1.0.0",
+  "description": "API de gestión de vehículos con Express y TypeScript",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/node": "^20.6.2",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "nodemonConfig": {
+    "watch": ["src"],
+    "ext": "ts,json",
+    "ignore": ["node_modules"],
+    "exec": "node --loader ts-node/esm ./src/index.ts"
+  }
+}
+
